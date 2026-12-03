@@ -740,6 +740,7 @@ Collection of LeetCode questions
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2685-count-the-number-of-complete-components) |
@@ -1040,6 +1041,7 @@ Collection of LeetCode questions
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/1306-jump-game-iii/) | Medium |
@@ -1084,6 +1086,7 @@ Collection of LeetCode questions
 | [0672-bulb-switcher-ii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/1306-jump-game-iii/) | Medium |
@@ -1148,6 +1151,7 @@ Collection of LeetCode questions
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3620-network-recovery-pathways) |
 ## Combinatorics
 |  |
@@ -1327,4 +1331,8 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
