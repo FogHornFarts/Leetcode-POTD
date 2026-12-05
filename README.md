@@ -110,6 +110,7 @@ Collection of LeetCode questions
 | [3501-maximize-active-section-with-trade-ii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3614-process-string-with-special-operations-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -461,6 +462,7 @@ Collection of LeetCode questions
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3614-process-string-with-special-operations-ii) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
@@ -1016,6 +1018,7 @@ Collection of LeetCode questions
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2751-robot-collisions](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/2751-robot-collisions/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Geometry
 |  |
 | ------- |
