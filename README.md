@@ -236,6 +236,7 @@ Collection of LeetCode questions
 | [2161-partition-array-according-to-given-pivot](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2256-minimum-average-difference](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2344-minimum-deletions-to-make-array-divisible) |
@@ -642,6 +643,7 @@ Collection of LeetCode questions
 | [1871-jump-game-vii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1872-stone-game-viii) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
+| [2256-minimum-average-difference](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/2574-left-and-right-sum-differences) |
 | [2615-sum-of-distances](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/2615-sum-of-distances/) | Medium |
 | [2906-construct-product-matrix](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/2906-construct-product-matrix/) | Medium |
