@@ -745,6 +745,7 @@ Collection of LeetCode questions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/FogHornFarts/Leetcode-POTD/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0287-find-the-duplicate-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0633-sum-of-square-numbers](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0633-sum-of-square-numbers) |
@@ -1360,6 +1361,7 @@ Collection of LeetCode questions
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/FogHornFarts/Leetcode-POTD/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
